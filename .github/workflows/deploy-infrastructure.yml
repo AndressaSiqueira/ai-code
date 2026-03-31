@@ -32,7 +32,7 @@ jobs:
         run: |
           az group create \
             --name ${{ secrets.RESOURCE_GROUP }} \
-            --location eastus
+            --location ${{ secrets.AZURE_LOCATION }}
 
       - name: 🚀 Deploy Bicep Template
         id: deploy

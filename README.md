@@ -147,7 +147,7 @@ git push -u origin main
 2. ✅ Cria Service Principal no Azure (autenticação OIDC)
 3. ✅ Cria Managed Identity para o Container App
 4. ✅ Configura permissões (RBAC)
-5. ✅ Cria 7 GitHub Secrets automaticamente no seu repo
+5. ✅ Cria 8 GitHub Secrets automaticamente no seu repo
 
 ⏱️ Tempo: ~2 minutos
 

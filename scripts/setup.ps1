@@ -299,6 +299,7 @@ Write-Host "Criando/atualizando secrets..."
 gh secret set AZURE_TENANT_ID --body $tenantId --repo $GitHubRepo
 gh secret set AZURE_CLIENT_ID --body $appId --repo $GitHubRepo
 gh secret set AZURE_SUBSCRIPTION_ID --body $subscriptionId --repo $GitHubRepo
+gh secret set AZURE_LOCATION --body $Location --repo $GitHubRepo
 gh secret set RESOURCE_GROUP --body $ResourceGroup --repo $GitHubRepo
 gh secret set CONTAINER_APP_NAME --body $ContainerAppName --repo $GitHubRepo
 gh secret set ACR_NAME --body $ACRName --repo $GitHubRepo
